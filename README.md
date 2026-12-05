@@ -3,6 +3,7 @@
 Scan your body with your phone, get a 3D model of you, and see how clothes will fit your real shape, not a picture of them on someone else.
 
 **Built so far:** body measurements from an iPhone scan (no tape measure), and a fit check that compares any piece of clothing with clothes you already own that fit well.
+
 **Next:** a map of where a garment will be tight or loose on your 3D body, then real cloth draped on it.
 
 ![Measuring a test body: the scan with its measuring lines on the left, the distance around the body at every height on the right](images/test-body-chart.png)
